@@ -18,3 +18,11 @@
 
 # 7주차
 - [7주차](./week07)
+
+# 9주차
+- [9주차](./week09/)
+- minikube로 노트북 안에 쿠버네티스 클러스터를 만들고, `kubectl run`과 `create deployment`의 차이(자가 치유)를 확인했다.
+
+# 10주차
+- [10주차](./week10/)
+- deployment.yaml, service.yaml로 선언형 배포를 하고 스케일링, 롤링 업데이트, 롤백을 실습했다.
