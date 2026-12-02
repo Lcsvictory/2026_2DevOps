@@ -30,3 +30,7 @@
 # 11주차
 - [11주차](./week11/)
 - ConfigMap, Secret으로 설정을 이미지 밖으로 분리하고 Redis를 연결했다. liveness/readiness probe 실패를 직접 확인했다.
+
+# 12주차
+- [12주차](./week12/)
+- GitHub Actions로 린트 → 테스트 → 이미지 빌드 → ghcr.io 푸시를 자동화했다. 일부러 빨간X를 만들고 고쳐 보고, main 브랜치 보호 규칙으로 깨진 PR의 머지를 막았다.
