@@ -26,3 +26,7 @@
 # 10주차
 - [10주차](./week10/)
 - deployment.yaml, service.yaml로 선언형 배포를 하고 스케일링, 롤링 업데이트, 롤백을 실습했다.
+
+# 11주차
+- [11주차](./week11/)
+- ConfigMap, Secret으로 설정을 이미지 밖으로 분리하고 Redis를 연결했다. liveness/readiness probe 실패를 직접 확인했다.
